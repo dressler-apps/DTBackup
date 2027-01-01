@@ -14,7 +14,7 @@ Programm für den Mac: sichert DEVONthink-Datenbanken als ZIP-Archive – geprü
 
 ## Quellcode
 
-Der Quellcode liegt im Ordner [source/](source/). Bauen mit Xcode: `./bauen.sh`.
+Der Quellcode liegt im Ordner [source/](source/). Bauen mit Xcode: `./bauen.sh`. Lizenz: [MIT](source/LICENSE).
 
 ## Support
 

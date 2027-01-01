@@ -15,6 +15,11 @@ Nicht erlaubt ist:
   - das Programm zu verändern, zu dekompilieren oder zurückzuentwickeln, soweit
     das Gesetz oder die Lizenzen der Fremdbestandteile dies nicht gestatten.
 
+Quellcode
+Der Quellcode steht unter der MIT-Lizenz (source/LICENSE). Für den Quellcode und
+daraus erstellte Programme gilt allein diese; die Einschränkungen oben betreffen
+ihn nicht.
+
 Haftung
 DTBackup wird unentgeltlich überlassen. Gehaftet wird nur für Vorsatz und grobe
 Fahrlässigkeit, nach dem Produkthaftungsgesetz sowie bei Verletzung von Leben,
