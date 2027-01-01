@@ -12,6 +12,10 @@ Programm für den Mac: sichert DEVONthink-Datenbanken als ZIP-Archive – geprü
 
 ![DTBackup](docs/img/app.png)
 
+## Quellcode
+
+Der Quellcode liegt im Ordner [source/](source/). Bauen mit Xcode: `./bauen.sh`.
+
 ## Support
 
 [Frage stellen](https://github.com/dressler-apps/DTBackup/discussions/new?category=q-a) · [Fehler melden](https://github.com/dressler-apps/DTBackup/issues/new?template=1-bug.yml) · [Wunsch äußern](https://github.com/dressler-apps/DTBackup/issues/new?template=2-feature.yml)
