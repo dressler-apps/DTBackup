@@ -2,7 +2,7 @@
 
 Programm für den Mac: sichert DEVONthink-Datenbanken als ZIP-Archive – geprüft, optimiert, auf Wunsch mit Ordnerstruktur-Export und nach Zeitplan.
 
-## Download – Version 1.71 vom 01.01.2027
+## Download – Version 1.80 vom 01.01.2027
 
 **[⬇ DTBackup-Mac.zip](https://github.com/dressler-apps/DTBackup/releases/latest/download/DTBackup-Mac.zip)** – Mac mit Apple-Chip, macOS 14 oder neuer, DEVONthink
 
